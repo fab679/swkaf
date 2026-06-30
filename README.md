@@ -28,12 +28,37 @@ over with OWL 2 RL.
   and module-referenced agents
 - **99 tests, all passing**
 
-## Quick start
+## Getting started
+
+### Clone & install
 
 ```bash
-pip install swkaf
-export OPENAI_API_KEY=sk-...
+git clone https://github.com/anomalyco/swkaf.git
+cd swkaf
+python -m venv .venv
+source .venv/bin/activate
+pip install -e ".[test]"
 ```
+
+### Set up an LLM provider
+
+```bash
+# OpenAI
+export OPENAI_API_KEY=sk-...
+
+# or Anthropic
+export ANTHROPIC_API_KEY=sk-ant-...
+
+# or none (uses Ollama locally — no API key needed)
+```
+
+### Run the example
+
+```bash
+python example.py
+```
+
+### Or use it in code
 
 ```python
 from swkaf import SWKAFAgent, tool
