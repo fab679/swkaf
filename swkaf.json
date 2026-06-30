@@ -1,0 +1,15 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "wakili": "./agent.py:agent"
+  },
+  "agents": [
+    {
+      "agent_id": "helper",
+      "model": "gpt-4o-mini",
+      "system_prompt": "You are a helpful assistant.",
+      "tools_module": "mytools",
+      "extract_memory": true
+    }
+  ]
+}

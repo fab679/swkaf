@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.swp
+*.swo
+*~
+build/
+dist/
+*.egg-info/
+*.egg
+wheels/
+.coverage
+coverage/
+.coverage.*
+htmlcov/
+.pytest_cache/
+
+# Virtual environments
+.venv
+.venv*
+env/
+venv/
+
+# Environment variables (secrets)
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Memory persistence (runtime data)
+memory/
+
+# Type checking
+mypy_cache/
+.dmypy.json
+dmypy.json
+*.pyi
+
+# Logs
+*.log
